@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Novara CSS — Design beyond Bootstrap. Faster than Tailwind. Premium by default.</title>
+<meta name="description" content="Novara CSS v1.0.0 — a premium, real-world CSS framework with 40+ components, 300+ utilities, dark mode and three themes.">
+<link rel="icon" href="../assets/favicon.ico">
+<link rel="stylesheet" href="../dist/novara.css">
+<style>
+.nv-doc-section{scroll-margin-top:90px;padding-bottom:1rem}
+.nv-example{border:1px solid var(--nv-border);border-radius:var(--nv-radius-lg) var(--nv-radius-lg) 0 0;padding:1.5rem;background:var(--nv-surface)}
+.nv-code{border:1px solid var(--nv-border);border-top:0;border-radius:0 0 var(--nv-radius-lg) var(--nv-radius-lg);padding:1rem;background:var(--nv-dark)}
+.nv-code pre{margin:0;background:transparent;padding:0}
+.nv-code code{color:#EDE9FE;background:transparent}
+.nv-sidebar{position:sticky;top:76px;max-height:calc(100vh - 90px);overflow-y:auto}
+.nv-sidebar .nav-link{padding:.35rem .75rem;font-size:.95rem}
+.nv-sidebar .nav-link.active{background:var(--nv-primary-100);color:var(--nv-primary)}
+</style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg sticky-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"><img src="../assets/novara-icon.svg" alt="Novara logo" style="height:2rem"> Novara <span class="badge badge-primary">v1.0.0</span></a>
+    <button class="navbar-toggler" data-nv-toggle="navbar" data-nv-target="#topNav" aria-expanded="false">☰</button>
+    <div class="navbar-collapse" id="topNav">
+      <ul class="navbar-nav ms-auto">
+        <li><a class="nav-link" href="#getting-started">Docs</a></li>
+        <li><a class="nav-link" href="#buttons">Components</a></li>
+        <li><a class="nav-link" href="#utilities">Utilities</a></li>
+        <li><a class="nav-link" href="#theming">Theming</a></li>
+        <li><a class="nav-link" href="https://github.com/shiboshreeroydev/novara-css">GitHub ↗</a></li>
+        <li><button class="btn btn-outline-primary btn-sm" data-nv-theme-toggle aria-pressed="false"><span class="nv-theme-icon">🌙</span> Theme</button></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<header class="nv-hero-gradient">
+  <div class="container text-center py-5">
+    <img src="../assets/logo.svg" alt="Novara CSS logo" class="mx-auto mb-4 animate-float" style="width:120px;height:120px;border-radius:28px">
+    <h1 class="display-4">Novara CSS</h1>
+    <p class="lead" style="color:rgba(255,255,255,.9)">Design beyond Bootstrap. Faster than Tailwind. Premium by default.</p>
+    <p><a class="btn btn-light btn-lg" href="#getting-started">Get Started</a> <a class="btn btn-glass btn-lg" href="#buttons">Browse Components</a></p>
+    <p class="mt-4"><span class="badge badge-light">40+ components</span> <span class="badge badge-light">300+ utilities</span> <span class="badge badge-light">3 premium themes</span> <span class="badge badge-light">0 dependencies</span> <span class="badge badge-light">MIT</span></p>
+    <div class="row justify-content-center mt-4"><div class="col-md-8"><pre style="text-align:left"><code>npm install novara-css
+&lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/shiboshreeroydev/novara-css@main/dist/novara.min.css"&gt;</code></pre></div></div>
+  </div>
+</header>
+<main class="container py-4">
+  <div class="row">
+    <aside class="col-lg-3 d-none d-lg-block"><nav class="nv-sidebar" data-nv-spy><div class="nav flex-column"><a class="nav-link" href="#getting-started">Getting Started</a><a class="nav-link" href="#layout">Layout & Grid</a><a class="nav-link" href="#typography">Typography</a><a class="nav-link" href="#colors">Colors</a><a class="nav-link" href="#buttons">Buttons</a><a class="nav-link" href="#cards">Cards</a><a class="nav-link" href="#forms">Forms</a><a class="nav-link" href="#tables">Tables</a><a class="nav-link" href="#navbar">Navbar</a><a class="nav-link" href="#tabs">Tabs</a><a class="nav-link" href="#accordion">Accordion</a><a class="nav-link" href="#modal">Modal</a><a class="nav-link" href="#dropdown">Dropdown</a><a class="nav-link" href="#alerts">Alerts</a><a class="nav-link" href="#badges">Badges</a><a class="nav-link" href="#pagination">Pagination & Breadcrumb</a><a class="nav-link" href="#progress">Progress & Spinners</a><a class="nav-link" href="#toasts">Toasts</a><a class="nav-link" href="#tooltips">Tooltips & Popovers</a><a class="nav-link" href="#carousel">Carousel</a><a class="nav-link" href="#offcanvas">Offcanvas</a><a class="nav-link" href="#utilities">Utilities</a><a class="nav-link" href="#theming">Theming & Dark Mode</a><a class="nav-link" href="#premium">Premium Extras</a><a class="nav-link" href="#pricing-demo">Pricing Cards</a></div></nav></aside>
+    <div class="col-12 col-lg-9">
+<section id="getting-started" class="nv-doc-section">
+  <h2 class="mt-8">Getting Started</h2><p class="lead">Add Novara with one link and one script. No build step, no dependencies.</p>
+  <div class="nv-example"><div class="alert alert-success"><strong>It works.</strong> This page is styled entirely by Novara CSS — no Bootstrap or Tailwind.</div></div>
+  <div class="nv-code"><div class="d-flex justify-content-between align-items-center mb-2"><span class="text-muted small">HTML</span><button class="btn btn-sm btn-outline-primary" data-nv-copy="#code-getting-started">Copy</button></div><pre id="code-getting-started"><code>&lt;link rel=&quot;stylesheet&quot; href=&quot;../dist/novara.css&quot;&gt;
+&lt;script src=&quot;../dist/novara.js&quot;&gt;&lt;/script&gt;</code></pre></div>
+</section>
+<section id="layout" class="nv-doc-section">
+  <h2 class="mt-8">Layout &amp; Grid</h2><p class="lead">A 12-column flex grid with containers, gutters, offsets and responsive breakpoints (sm 576 · md 768 · lg 992 · xl 1200 · xxl 1400).</p>
+  <div class="nv-example"><div class="container-fluid"><div class="row g-3"><div class="col-12 col-md-6 col-lg-4"><div class="card"><div class="card-body">col-lg-4</div></div></div><div class="col-12 col-md-6 col-lg-4"><div class="card"><div class="card-body">col-lg-4</div></div></div><div class="col-12 col-md-12 col-lg-4"><div class="card"><div class="card-body">col-lg-4</div></div></div></div></div></div>
+  <div class="nv-code"><div class="d-flex justify-content-between align-items-center mb-2"><span class="text-muted small">HTML</span><button class="btn btn-sm btn-outline-primary" data-nv-copy="#code-layout">Copy</button></div><pre id="code-layout"><code>&lt;div class=&quot;container&quot;&gt;
+  &lt;div class=&quot;row g-3&quot;&gt;
+    &lt;div class=&quot;col-12 col-md-6 col-lg-4&quot;&gt;…&lt;/div&gt;
+    &lt;div class=&quot;col-12 col-md-6 col-lg-4&quot;&gt;…&lt;/div&gt;
+    &lt;div class=&quot;col-12 col-md-12 col-lg-4&quot;&gt;…&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre></div>
+</section>
+<section id="typography" class="nv-doc-section">
+  <h2 class="mt-8">Typography</h2><p class="lead">Inter / Plus Jakarta Sans stack, display sizes, lead text and semantic headings.</p>
+  <div class="nv-example"><h1>Heading 1</h1><h3>Heading 3</h3><p class="display-6">Display 6</p><p class="lead">Lead paragraph — larger, lighter, muted.</p><p>Body copy with <code>inline code</code>, <mark>highlight</mark> and <a href="#typography">a link</a>.</p></div>
+  <div class="nv-code"><div class="d-flex justify-content-between align-items-center mb-2"><span class="text-muted small">HTML</span><button class="btn btn-sm btn-outline-primary" data-nv-copy="#code-typography">Copy</button></div><pre id="code-typography"><code>&lt;h1&gt;Heading 1&lt;/h1&gt;
+&lt;p class=&quot;display-6&quot;&gt;Display 6&lt;/p&gt;
+&lt;p class=&quot;lead&quot;&gt;Lead paragraph.&lt;/p&gt;</code></pre></div>
+</section>
+<section id="colors" class="nv-doc-section">
+  <h2 class="mt-8">Colors</h2><p class="lead">Violet primary, fuchsia secondary, amber accent — plus success, danger, warning, info, light and dark.</p>
+  <div class="nv-example"><div class="d-flex gap-2 flex-wrap"><span class="badge badge-primary">Primary</span><span class="badge badge-secondary">Secondary</span><span class="badge badge-success">Success</span><span class="badge badge-danger">Danger</span><span class="badge badge-warning">Warning</span><span class="badge badge-info">Info</span><span class="badge badge-dark">Dark</span></div><div class="d-flex gap-2 mt-3"><div class="p-3 rounded bg-primary text-white">.bg-primary</div><div class="p-3 rounded bg-gradient text-white">.bg-gradient</div><div class="p-3 rounded nv-glass">.nv-glass</div></div></div>
+  <div class="nv-code"><div class="d-flex justify-content-between align-items-center mb-2"><span class="text-muted small">HTML</span><button class="btn btn-sm btn-outline-primary" data-nv-copy="#code-colors">Copy</button></div><pre id="code-colors"><code>&lt;span class=&quot;badge badge-primary&quot;&gt;Primary&lt;/span&gt;
+&lt;div class=&quot;bg-gradient text-white p-3 rounded&quot;&gt;Gradient&lt;/div&gt;</code></pre></div>
+</section>
+<section id="buttons" class="nv-doc-section">
+  <h2 class="mt-8">Buttons</h2><p class="lead">Eleven variants, three sizes, pill, block, gradient, glass and a loading state.</p>
+  <div class="nv-example"><div class="d-flex gap-2 flex-wrap"><button class="btn btn-primary">Primary</button><button class="btn btn-secondary">Secondary</button><button class="btn btn-success">Success</button><button class="btn btn-danger">Danger</button><button class="btn btn-outline-primary">Outline</button><button class="btn btn-ghost">Ghost</button><button class="btn btn-gradient">Gradient</button><button class="btn btn-glass">Glass</button><button class="btn btn-primary btn-pill">Pill</button><button class="btn btn-primary btn-loading"><span class="nv-spinner"></span> Loading…</button></div><div class="d-flex gap-2 mt-3"><button class="btn btn-primary btn-sm">Small</button><button class="btn btn-primary">Default</button><button class="btn btn-primary btn-lg">Large</button></div></div>
+  <div class="nv-code"><div class="d-flex justify-content-between align-items-center mb-2"><span class="text-muted small">HTML</span><button class="btn btn-sm btn-outline-primary" data-nv-copy="#code-buttons">Copy</button></div><pre id="code-buttons"><code>&lt;button class=&quot;btn btn-primary&quot;&gt;Primary&lt;/button&gt;
+&lt;button class=&quot;btn btn-gradient&quot;&gt;Gradient&lt;/button&gt;
+&lt;button class=&quot;btn btn-outline-primary btn-lg&quot;&gt;Large outline&lt;/button&gt;</code></pre></div>
+</section>
+<section id="cards" class="nv-doc-section">
+  <h2 class="mt-8">Cards</h2><p class="lead">Header / body / footer, horizontal, glass and gradient-border cards.</p>
+  <div class="nv-example"><div class="row g-3"><div class="col-md-6"><div class="card card-hover"><div class="card-header">Featured</div><div class="card-body"><h5 class="card-title">Aurora Card</h5><p class="card-text">Premium by default: soft shadow, rounded corners, hover lift.</p><a href="#cards" class="btn btn-primary btn-sm">Learn more</a></div><div class="card-footer text-muted">Updated today</div></div></div><div class="col-md-6"><div class="card nv-gradient-border"><div class="card-body"><h5 class="card-title nv-gradient-text">Gradient border</h5><p class="card-text">A two-layer background trick draws the aurora gradient as the border.</p></div></div></div></div></div>
+  <div class="nv-code"><div class="d-flex justify-content-between align-items-center mb-2"><span class="text-muted small">HTML</span><button class="btn btn-sm btn-outline-primary" data-nv-copy="#code-cards">Copy</button></div><pre id="code-cards"><code>&lt;div class=&quot;card&quot;&gt;
+  &lt;div class=&quot;card-header&quot;&gt;Featured&lt;/div&gt;
+  &lt;div class=&quot;card-body&quot;&gt;&lt;h5 class=&quot;card-title&quot;&gt;Aurora Card&lt;/h5&gt;&lt;/div&gt;
+  &lt;div class=&quot;card-footer&quot;&gt;Updated today&lt;/div&gt;
+&lt;/div&gt;</code></pre></div>
+</section>
+<section id="forms" class="nv-doc-section">
+  <h2 class="mt-8">Forms</h2><p class="lead">Inputs, selects, floating labels, switches, ranges, input groups and validation states.</p>
+  <div class="nv-example"><form onsubmit="return false"><div class="mb-3"><label class="form-label" for="f-email">Email address</label><input id="f-email" class="form-control" type="email" placeholder="you@roytech.example" value="shiboshree@roytech.example"><div class="form-text">We never share your email.</div></div><div class="mb-3"><label class="form-label">Plan</label><select class="form-select"><option>Starter — free</option><option selected>Pro — $12/mo</option><option>Team — $29/mo</option></select></div><div class="form-floating mb-3"><input class="form-control" id="f-float" placeholder="Name"><label for="f-float">Your name</label></div><div class="form-check form-switch"><input class="form-check-input" type="checkbox" id="f-sw" checked><label class="form-check-label" for="f-sw">Email me product updates</label></div><div class="mb-3"><label class="form-label">Volume</label><input type="range" class="form-range" value="70"></div><div class="mb-3"><label class="form-label">Username</label><div class="input-group"><span class="input-group-text">@</span><input class="form-control is-valid" value="shiboshreeroy"><input class="form-control is-invalid" value=""><div class="invalid-feedback">Username is required.</div></div></div><button class="btn btn-primary" type="submit">Save settings</button></form></div>
+  <div class="nv-code"><div class="d-flex justify-content-between align-items-center mb-2"><span class="text-muted small">HTML</span><button class="btn btn-sm btn-outline-primary" data-nv-copy="#code-forms">Copy</button></div><pre id="code-forms"><code>&lt;label class=&quot;form-label&quot; for=&quot;email&quot;&gt;Email&lt;/label&gt;
+&lt;input id=&quot;email&quot; class=&quot;form-control&quot; type=&quot;email&quot;&gt;
+&lt;div class=&quot;form-floating&quot;&gt;&lt;input class=&quot;form-control&quot; placeholder=&quot;Name&quot;&gt;&lt;label&gt;Your name&lt;/label&gt;&lt;/div&gt;</code></pre></div>
+</section>
+<section id="tables" class="nv-doc-section">
+  <h2 class="mt-8">Tables</h2><p class="lead">Striped, hover, bordered and responsive tables.</p>
+  <div class="nv-example"><div class="table-responsive"><table class="table table-striped table-hover"><thead><tr><th>Plan</th><th>Price</th><th>Users</th><th>Status</th></tr></thead><tbody><tr><td>Starter</td><td>$0</td><td>1</td><td><span class="badge badge-success">Active</span></td></tr><tr><td>Pro</td><td>$12</td><td>5</td><td><span class="badge badge-primary">Popular</span></td></tr><tr><td>Team</td><td>$29</td><td>Unlimited</td><td><span class="badge badge-warning">Trial</span></td></tr></tbody></table></div></div>
+  <div class="nv-code"><div class="d-flex justify-content-between align-items-center mb-2"><span class="text-muted small">HTML</span><button class="btn btn-sm btn-outline-primary" data-nv-copy="#code-tables">Copy</button></div><pre id="code-tables"><code>&lt;table class=&quot;table table-striped table-hover&quot;&gt;
+  &lt;thead&gt;&lt;tr&gt;&lt;th&gt;Plan&lt;/th&gt;&lt;th&gt;Price&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;
+  &lt;tbody&gt;&lt;tr&gt;&lt;td&gt;Pro&lt;/td&gt;&lt;td&gt;$12&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;
+&lt;/table&gt;</code></pre></div>
+</section>
+<section id="navbar" class="nv-doc-section">
+  <h2 class="mt-8">Navbar</h2><p class="lead">Sticky, responsive collapse, dark and gradient variants. Resize the page — the toggler appears below 992px.</p>
+  <div class="nv-example"><nav class="navbar navbar-expand-lg rounded"><a class="navbar-brand" href="#navbar">Novara</a><button class="navbar-toggler" data-nv-toggle="navbar" data-nv-target="#demoNav" aria-expanded="false">☰</button><div class="navbar-collapse" id="demoNav"><ul class="navbar-nav"><li><a class="nav-link active" href="#navbar">Home</a></li><li><a class="nav-link" href="#cards">Components</a></li><li><a class="nav-link" href="#pricing-demo">Pricing</a></li></ul></div></nav></div>
+  <div class="nv-code"><div class="d-flex justify-content-between align-items-center mb-2"><span class="text-muted small">HTML</span><button class="btn btn-sm btn-outline-primary" data-nv-copy="#code-navbar">Copy</button></div><pre id="code-navbar"><code>&lt;nav class=&quot;navbar navbar-expand-lg&quot;&gt;
+  &lt;a class=&quot;navbar-brand&quot; href=&quot;#&quot;&gt;Novara&lt;/a&gt;
+  &lt;button class=&quot;navbar-toggler&quot; data-nv-toggle=&quot;navbar&quot; data-nv-target=&quot;#nav&quot;&gt;☰&lt;/button&gt;
+  &lt;div class=&quot;navbar-collapse&quot; id=&quot;nav&quot;&gt;&lt;ul class=&quot;navbar-nav&quot;&gt;…&lt;/ul&gt;&lt;/div&gt;
+&lt;/nav&gt;</code></pre></div>
+</section>
+<section id="tabs" class="nv-doc-section">
+  <h2 class="mt-8">Tabs</h2><p class="lead">Tabs and pills driven by data-nv-tab — no JS wiring needed.</p>
+  <div class="nv-example"><div data-nv-tabs><ul class="nav nav-tabs"><li><button class="nav-link active" data-nv-tab="#tab-a" aria-selected="true">Overview</button></li><li><button class="nav-link" data-nv-tab="#tab-b">Specs</button></li><li><button class="nav-link" data-nv-tab="#tab-c">Reviews</button></li></ul><div class="tab-content pt-3"><div class="tab-pane active" id="tab-a">Novara ships 40+ components and 300+ utilities in one CSS file.</div><div class="tab-pane" id="tab-b">CSS ~70KB+ · JS ~0 deps · MIT licence.</div><div class="tab-pane" id="tab-c">★★★★★ “Premium by default.” — every demo on this page.</div></div></div></div>
+  <div class="nv-code"><div class="d-flex justify-content-between align-items-center mb-2"><span class="text-muted small">HTML</span><button class="btn btn-sm btn-outline-primary" data-nv-copy="#code-tabs">Copy</button></div><pre id="code-tabs"><code>&lt;ul class=&quot;nav nav-tabs&quot;&gt;&lt;li&gt;&lt;button class=&quot;nav-link active&quot; data-nv-tab=&quot;#tab-a&quot;&gt;Overview&lt;/button&gt;&lt;/li&gt;&lt;/ul&gt;
+&lt;div class=&quot;tab-content&quot;&gt;&lt;div class=&quot;tab-pane active&quot; id=&quot;tab-a&quot;&gt;…&lt;/div&gt;&lt;/div&gt;</code></pre></div>
+</section>
+<section id="accordion" class="nv-doc-section">
+  <h2 class="mt-8">Accordion</h2><p class="lead">Exclusive open per group via data-nv-parent, with aria-expanded.</p>
+  <div class="nv-example"><div class="accordion" id="demoAcc"><div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button" data-nv-toggle="collapse" data-nv-target="#acc1" data-nv-parent="#demoAcc" aria-expanded="true">Is Novara production-ready?</button></h3><div class="collapse show" id="acc1"><div class="accordion-body">Yes — real components, keyboard support, dark mode and print styles, tested locally.</div></div></div><div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button" data-nv-toggle="collapse" data-nv-target="#acc2" data-nv-parent="#demoAcc" aria-expanded="false">Does it need a build step?</button></h3><div class="collapse" id="acc2"><div class="accordion-body">No. Link the CSS and JS and ship.</div></div></div></div></div>
+  <div class="nv-code"><div class="d-flex justify-content-between align-items-center mb-2"><span class="text-muted small">HTML</span><button class="btn btn-sm btn-outline-primary" data-nv-copy="#code-accordion">Copy</button></div><pre id="code-accordion"><code>&lt;button class=&quot;accordion-button&quot; data-nv-toggle=&quot;collapse&quot; data-nv-target=&quot;#acc1&quot; data-nv-parent=&quot;#demoAcc&quot;&gt;Question&lt;/button&gt;
+&lt;div class=&quot;collapse show&quot; id=&quot;acc1&quot;&gt;&lt;div class=&quot;accordion-body&quot;&gt;Answer&lt;/div&gt;&lt;/div&gt;</code></pre></div>
+</section>
+<section id="modal" class="nv-doc-section">
+  <h2 class="mt-8">Modal</h2><p class="lead">Focus-aware, Esc to close, backdrop click to close.</p>
+  <div class="nv-example"><button class="btn btn-primary" data-nv-toggle="modal" data-nv-target="#demoModal">Open demo modal</button><div class="modal" id="demoModal" tabindex="-1"><div class="modal-dialog"><div class="modal-content"><div class="modal-header"><h5 class="modal-title">Welcome to Novara</h5><button class="btn-close" data-nv-dismiss="modal" aria-label="Close"></button></div><div class="modal-body"><p>This modal is pure Novara — open it, press Esc, or click the backdrop.</p></div><div class="modal-footer"><button class="btn btn-light" data-nv-dismiss="modal">Close</button><button class="btn btn-gradient" data-nv-dismiss="modal">Get started</button></div></div></div></div></div>
+  <div class="nv-code"><div class="d-flex justify-content-between align-items-center mb-2"><span class="text-muted small">HTML</span><button class="btn btn-sm btn-outline-primary" data-nv-copy="#code-modal">Copy</button></div><pre id="code-modal"><code>&lt;button class=&quot;btn btn-primary&quot; data-nv-toggle=&quot;modal&quot; data-nv-target=&quot;#demoModal&quot;&gt;Open modal&lt;/button&gt;
+&lt;div class=&quot;modal&quot; id=&quot;demoModal&quot;&gt;&lt;div class=&quot;modal-dialog&quot;&gt;&lt;div class=&quot;modal-content&quot;&gt;…&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</code></pre></div>
+</section>
+<section id="dropdown" class="nv-doc-section">
+  <h2 class="mt-8">Dropdown</h2><p class="lead">Click to open, Esc or outside-click to close.</p>
+  <div class="nv-example"><div class="dropdown"><button class="btn btn-primary dropdown-toggle" data-nv-toggle="dropdown" aria-expanded="false">Actions</button><ul class="dropdown-menu"><li><a class="dropdown-item" href="#dropdown">Edit project</a></li><li><a class="dropdown-item" href="#dropdown">Duplicate</a></li><li><hr class="dropdown-divider"></li><li><a class="dropdown-item text-danger" href="#dropdown">Delete</a></li></ul></div></div>
+  <div class="nv-code"><div class="d-flex justify-content-between align-items-center mb-2"><span class="text-muted small">HTML</span><button class="btn btn-sm btn-outline-primary" data-nv-copy="#code-dropdown">Copy</button></div><pre id="code-dropdown"><code>&lt;div class=&quot;dropdown&quot;&gt;&lt;button class=&quot;btn dropdown-toggle&quot; data-nv-toggle=&quot;dropdown&quot;&gt;Actions&lt;/button&gt;&lt;ul class=&quot;dropdown-menu&quot;&gt;&lt;li&gt;&lt;a class=&quot;dropdown-item&quot; href=&quot;#&quot;&gt;Edit&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;</code></pre></div>
+</section>
+<section id="alerts" class="nv-doc-section">
+  <h2 class="mt-8">Alerts</h2><p class="lead">Eight tones, dismissible, with headings and links.</p>
+  <div class="nv-example"><div class="alert alert-primary alert-dismissible"><div><div class="alert-heading">Heads up</div>Novara v1.0.0 is out — <a class="alert-link" href="#getting-started">read the changelog</a>.</div><button class="btn-close" data-nv-dismiss="alert" aria-label="Close"></button></div><div class="alert alert-success">✓ Your settings were saved.</div><div class="alert alert-danger">✕ Payment failed — check your card and retry.</div></div>
+  <div class="nv-code"><div class="d-flex justify-content-between align-items-center mb-2"><span class="text-muted small">HTML</span><button class="btn btn-sm btn-outline-primary" data-nv-copy="#code-alerts">Copy</button></div><pre id="code-alerts"><code>&lt;div class=&quot;alert alert-success alert-dismissible&quot;&gt;Saved. &lt;button class=&quot;btn-close&quot; data-nv-dismiss=&quot;alert&quot;&gt;&lt;/button&gt;&lt;/div&gt;</code></pre></div>
+</section>
+<section id="badges" class="nv-doc-section">
+  <h2 class="mt-8">Badges</h2><p class="lead">Pill and outline variants for counts and status.</p>
+  <div class="nv-example"><h4>Notifications <span class="badge badge-primary">4</span></h4><p><span class="badge badge-pill badge-success">● Live</span> <span class="badge badge-pill badge-outline-primary">Beta</span> <span class="badge badge-pill badge-warning">3 overdue</span></p></div>
+  <div class="nv-code"><div class="d-flex justify-content-between align-items-center mb-2"><span class="text-muted small">HTML</span><button class="btn btn-sm btn-outline-primary" data-nv-copy="#code-badges">Copy</button></div><pre id="code-badges"><code>&lt;span class=&quot;badge badge-primary&quot;&gt;4&lt;/span&gt;
+&lt;span class=&quot;badge badge-pill badge-success&quot;&gt;Live&lt;/span&gt;</code></pre></div>
+</section>
+<section id="pagination" class="nv-doc-section">
+  <h2 class="mt-8">Pagination</h2><p class="lead">With active / disabled states and sm / lg sizes.</p>
+  <div class="nv-example"><nav aria-label="Page"><ul class="pagination"><li class="page-item disabled"><a class="page-link" href="#pagination">‹ Prev</a></li><li class="page-item active"><a class="page-link" href="#pagination">1</a></li><li class="page-item"><a class="page-link" href="#pagination">2</a></li><li class="page-item"><a class="page-link" href="#pagination">3</a></li><li class="page-item"><a class="page-link" href="#pagination">Next ›</a></li></ul></nav><nav aria-label="Breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="#getting-started">Docs</a></li><li class="breadcrumb-item"><a href="#components">Components</a></li><li class="breadcrumb-item active">Pagination</li></ol></nav></div>
+  <div class="nv-code"><div class="d-flex justify-content-between align-items-center mb-2"><span class="text-muted small">HTML</span><button class="btn btn-sm btn-outline-primary" data-nv-copy="#code-pagination">Copy</button></div><pre id="code-pagination"><code>&lt;ul class=&quot;pagination&quot;&gt;&lt;li class=&quot;page-item active&quot;&gt;&lt;a class=&quot;page-link&quot; href=&quot;#&quot;&gt;1&lt;/a&gt;&lt;/li&gt;&lt;li class=&quot;page-item&quot;&gt;&lt;a class=&quot;page-link&quot; href=&quot;#&quot;&gt;2&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</code></pre></div>
+</section>
+<section id="progress" class="nv-doc-section">
+  <h2 class="mt-8">Progress &amp; Spinners</h2><p class="lead">Striped, animated and gradient bars; border and grow spinners.</p>
+  <div class="nv-example"><div class="progress mb-2"><div class="progress-bar" style="width:72%">72%</div></div><div class="progress mb-2"><div class="progress-bar progress-bar-striped progress-bar-animated progress-bar-gradient" style="width:45%"></div></div><p><span class="nv-spinner"></span> <span class="nv-spinner nv-spinner-sm"></span> <span class="nv-spinner nv-spinner-grow"></span> <span class="placeholder col-6"></span></p></div>
+  <div class="nv-code"><div class="d-flex justify-content-between align-items-center mb-2"><span class="text-muted small">HTML</span><button class="btn btn-sm btn-outline-primary" data-nv-copy="#code-progress">Copy</button></div><pre id="code-progress"><code>&lt;div class=&quot;progress&quot;&gt;&lt;div class=&quot;progress-bar&quot; style=&quot;width:72%&quot;&gt;72%&lt;/div&gt;&lt;/div&gt;
+&lt;span class=&quot;nv-spinner&quot;&gt;&lt;/span&gt;</code></pre></div>
+</section>
+<section id="toasts" class="nv-doc-section">
+  <h2 class="mt-8">Toasts</h2><p class="lead">Toast helper via Novara.toast() or a data attribute — top-right by default.</p>
+  <div class="nv-example"><button class="btn btn-success" data-nv-toggle="toast" data-nv-message="Profile saved successfully." data-nv-toast-type="success">Show success toast</button> <button class="btn btn-dark" onclick="Novara.toast('Hello from Novara JS.', '', 3000)">Show JS toast</button></div>
+  <div class="nv-code"><div class="d-flex justify-content-between align-items-center mb-2"><span class="text-muted small">HTML</span><button class="btn btn-sm btn-outline-primary" data-nv-copy="#code-toasts">Copy</button></div><pre id="code-toasts"><code>&lt;button data-nv-toggle=&quot;toast&quot; data-nv-message=&quot;Saved.&quot; data-nv-toast-type=&quot;success&quot;&gt;Toast&lt;/button&gt;
+Novara.toast(&quot;Hello!&quot;, &quot;success&quot;);</code></pre></div>
+</section>
+<section id="tooltips" class="nv-doc-section">
+  <h2 class="mt-8">Tooltips &amp; Popovers</h2><p class="lead">Hover tooltips and click popovers, positioned by JS.</p>
+  <div class="nv-example"><button class="btn btn-outline-primary" data-nv-tooltip="Ships with dark mode included.">Hover me</button> <button class="btn btn-outline-secondary" data-nv-toggle="popover" data-nv-title="Popover title" data-nv-content="Extra detail lives here — no extra JS needed.">Click for popover</button></div>
+  <div class="nv-code"><div class="d-flex justify-content-between align-items-center mb-2"><span class="text-muted small">HTML</span><button class="btn btn-sm btn-outline-primary" data-nv-copy="#code-tooltips">Copy</button></div><pre id="code-tooltips"><code>&lt;button data-nv-tooltip=&quot;Helpful hint&quot;&gt;Hover me&lt;/button&gt;
+&lt;button data-nv-toggle=&quot;popover&quot; data-nv-title=&quot;Title&quot; data-nv-content=&quot;Body&quot;&gt;Popover&lt;/button&gt;</code></pre></div>
+</section>
+<section id="carousel" class="nv-doc-section">
+  <h2 class="mt-8">Carousel</h2><p class="lead">Auto-play (5s), pause on hover, prev/next and indicators.</p>
+  <div class="nv-example"><div class="carousel" data-nv-carousel data-nv-interval="5000"><div class="carousel-inner"><div class="carousel-item active"><div class="p-5 text-center text-white" style="background:linear-gradient(135deg,#7C3AED,#EC4899)"><h3>Aurora</h3><p>Violet → fuchsia, the Novara signature.</p></div></div><div class="carousel-item"><div class="p-5 text-center text-white" style="background:linear-gradient(135deg,#0B0B1A,#312E81)"><h3>Midnight</h3><p>Deep dark surfaces, glowing accents.</p></div></div><div class="carousel-item"><div class="p-5 text-center" style="background:linear-gradient(135deg,#F59E0B,#DB2777);color:#fff"><h3>Sunset</h3><p>Warm amber energy for bold pages.</p></div></div></div><button class="carousel-control carousel-control-prev" data-nv-slide="prev" aria-label="Previous">‹</button><button class="carousel-control carousel-control-next" data-nv-slide="next" aria-label="Next">›</button><div class="carousel-indicators"><button class="active" aria-label="Slide 1"></button><button aria-label="Slide 2"></button><button aria-label="Slide 3"></button></div></div></div>
+  <div class="nv-code"><div class="d-flex justify-content-between align-items-center mb-2"><span class="text-muted small">HTML</span><button class="btn btn-sm btn-outline-primary" data-nv-copy="#code-carousel">Copy</button></div><pre id="code-carousel"><code>&lt;div class=&quot;carousel&quot; data-nv-carousel&gt;
+  &lt;div class=&quot;carousel-inner&quot;&gt;&lt;div class=&quot;carousel-item active&quot;&gt;…&lt;/div&gt;&lt;/div&gt;
+  &lt;button data-nv-slide=&quot;prev&quot;&gt;‹&lt;/button&gt;&lt;button data-nv-slide=&quot;next&quot;&gt;›&lt;/button&gt;
+&lt;/div&gt;</code></pre></div>
+</section>
+<section id="offcanvas" class="nv-doc-section">
+  <h2 class="mt-8">Offcanvas</h2><p class="lead">Slide-in panels from any edge.</p>
+  <div class="nv-example"><button class="btn btn-dark" data-nv-toggle="offcanvas" data-nv-target="#demoCanvas">Open menu</button><div class="offcanvas offcanvas-start" id="demoCanvas" tabindex="-1"><div class="offcanvas-header"><h5>Menu</h5><button class="btn-close" data-nv-dismiss="offcanvas" aria-label="Close"></button></div><div class="offcanvas-body"><ul class="list-group list-group-flush"><li class="list-group-item">Dashboard</li><li class="list-group-item">Projects</li><li class="list-group-item">Settings</li></ul></div></div></div>
+  <div class="nv-code"><div class="d-flex justify-content-between align-items-center mb-2"><span class="text-muted small">HTML</span><button class="btn btn-sm btn-outline-primary" data-nv-copy="#code-offcanvas">Copy</button></div><pre id="code-offcanvas"><code>&lt;button data-nv-toggle=&quot;offcanvas&quot; data-nv-target=&quot;#menu&quot;&gt;Menu&lt;/button&gt;
+&lt;div class=&quot;offcanvas offcanvas-start&quot; id=&quot;menu&quot;&gt;…&lt;/div&gt;</code></pre></div>
+</section>
+<section id="utilities" class="nv-doc-section">
+  <h2 class="mt-8">Utilities</h2><p class="lead">Tailwind-style spacing, flex, display, text and background helpers — with sm/md/lg/xl responsive variants.</p>
+  <div class="nv-example"><div class="d-flex gap-3 flex-wrap"><div class="p-4 bg-soft-primary rounded-lg fw-bold">.p-4 .bg-soft-primary</div><div class="px-4 py-2 bg-dark text-white rounded-pill">.rounded-pill</div><div class="p-3 shadow-lg rounded">.shadow-lg</div><div class="p-3 border border-primary rounded text-primary">.border-primary</div></div><p class="text-center fw-bold mt-3">.text-center .fw-bold — <span class="text-gradient">gradient text</span></p></div>
+  <div class="nv-code"><div class="d-flex justify-content-between align-items-center mb-2"><span class="text-muted small">HTML</span><button class="btn btn-sm btn-outline-primary" data-nv-copy="#code-utilities">Copy</button></div><pre id="code-utilities"><code>&lt;div class=&quot;d-flex justify-content-between align-items-center gap-4 p-4&quot;&gt;
+  &lt;div class=&quot;text-center fw-bold&quot;&gt;Centered&lt;/div&gt;
+&lt;/div&gt;</code></pre></div>
+</section>
+<section id="theming" class="nv-doc-section">
+  <h2 class="mt-8">Theming &amp; Dark Mode</h2><p class="lead">Toggle the moon button in the navbar. Themes persist in localStorage and respect prefers-color-scheme. Try the three premium themes:</p>
+  <div class="nv-example"><div class="d-flex gap-2 flex-wrap"><button class="btn btn-outline-primary" data-nv-theme-set="aurora">Aurora</button><button class="btn btn-dark" data-nv-theme-set="midnight">Midnight</button><button class="btn btn-warning" data-nv-theme-set="sunset">Sunset</button><button class="btn btn-light" onclick="document.documentElement.removeAttribute('data-nv-theme')">Default</button></div><p class="mt-3 text-muted">Override any token: <code>:root { --nv-primary: #0EA5E9; }</code> — every component follows.</p></div>
+  <div class="nv-code"><div class="d-flex justify-content-between align-items-center mb-2"><span class="text-muted small">HTML</span><button class="btn btn-sm btn-outline-primary" data-nv-copy="#code-theming">Copy</button></div><pre id="code-theming"><code>&lt;html data-theme=&quot;dark&quot; data-nv-theme=&quot;sunset&quot;&gt;
+&lt;button data-nv-theme-toggle&gt;Toggle theme&lt;/button&gt;</code></pre></div>
+</section>
+<section id="premium" class="nv-doc-section">
+  <h2 class="mt-8">Premium Extras</h2><p class="lead">Glassmorphism, aurora backgrounds, glow shadows, gradient text and motion.</p>
+  <div class="nv-example"><div class="nv-aurora-bg p-4 rounded-xl"><div class="nv-glass p-4 rounded-lg text-center"><h4 class="nv-gradient-text">Glass over aurora</h4><p class="mb-3">Blurred, saturated, luminous.</p><button class="btn btn-gradient nv-glow">Glow button</button> <span class="badge badge-primary animate-float d-inline-block ms-2">Floating</span></div></div><div class="row g-3 mt-3"><div class="col-md-4"><div class="stat-card"><div class="stat-label">Active users</div><div class="stat-value">12,480</div><div class="stat-change up">▲ 18% this month</div></div></div><div class="col-md-4"><div class="stat-card"><div class="stat-label">Revenue</div><div class="stat-value">$48,290</div><div class="stat-change up">▲ 9% this month</div></div></div><div class="col-md-4"><div class="stat-card"><div class="stat-label">Churn</div><div class="stat-value">1.9%</div><div class="stat-change down">▼ 0.4% this month</div></div></div></div></div>
+  <div class="nv-code"><div class="d-flex justify-content-between align-items-center mb-2"><span class="text-muted small">HTML</span><button class="btn btn-sm btn-outline-primary" data-nv-copy="#code-premium">Copy</button></div><pre id="code-premium"><code>&lt;div class=&quot;nv-aurora-bg&quot;&gt;&lt;div class=&quot;nv-glass&quot;&gt;Glass card&lt;/div&gt;&lt;/div&gt;
+&lt;h2 class=&quot;nv-gradient-text&quot;&gt;Gradient heading&lt;/h2&gt;</code></pre></div>
+</section>
+<section id="pricing-demo" class="nv-doc-section">
+  <h2 class="mt-8">Pricing Cards</h2><p class="lead">Featured card with a real gradient border.</p>
+  <div class="nv-example"><div class="row g-3"><div class="col-md-4"><div class="pricing-card"><h5>Starter</h5><div class="pricing-price">$0<small>/mo</small></div><p class="text-muted">For side projects</p><a class="btn btn-outline-primary btn-block" href="#pricing-demo">Choose</a></div></div><div class="col-md-4"><div class="pricing-card featured"><span class="badge badge-primary">Most popular</span><h5 class="mt-2">Pro</h5><div class="pricing-price">$12<small>/mo</small></div><p class="text-muted">For serious products</p><a class="btn btn-gradient btn-block" href="#pricing-demo">Choose Pro</a></div></div><div class="col-md-4"><div class="pricing-card"><h5>Team</h5><div class="pricing-price">$29<small>/mo</small></div><p class="text-muted">For whole teams</p><a class="btn btn-outline-primary btn-block" href="#pricing-demo">Choose</a></div></div></div></div>
+  <div class="nv-code"><div class="d-flex justify-content-between align-items-center mb-2"><span class="text-muted small">HTML</span><button class="btn btn-sm btn-outline-primary" data-nv-copy="#code-pricing-demo">Copy</button></div><pre id="code-pricing-demo"><code>&lt;div class=&quot;pricing-card featured&quot;&gt;&lt;div class=&quot;pricing-price&quot;&gt;$12&lt;small&gt;/mo&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;</code></pre></div>
+</section></div>
+  </div>
+</main>
+<footer class="border-top py-4"><div class="container text-center text-muted">
+  <p>Novara CSS v1.0.0 — MIT License · Built by <strong>Shiboshree Roy</strong> · <strong>RoyTech USA</strong>, Rangpur, Bangladesh</p>
+  <p><a href="https://github.com/shiboshreeroydev/novara-css">github.com/shiboshreeroydev/novara-css</a> · <a href="../examples/starter-template.html">Starter template</a> · <a href="examples/landing.html">Landing example</a> · <a href="examples/dashboard.html">Dashboard example</a> · <a href="examples/pricing.html">Pricing example</a></p>
+</div></footer>
+<div class="toast-container top-end"></div>
+<script src="../dist/novara.js"></script>
+</body>
+</html>
