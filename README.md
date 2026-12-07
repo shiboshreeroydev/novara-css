@@ -20,14 +20,14 @@ Novara CSS is a real-world, production-ready CSS framework: **40+ components** a
 
 ## 🚀 Install
 
-**CDN** (after the GitHub repo is public — link the file directly for now):
+**CDN**:
 
 ```html
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/shiboshreeroydev/novara-css@main/dist/novara.min.css">
 <script src="https://cdn.jsdelivr.net/gh/shiboshreeroydev/novara-css@main/dist/novara.min.js"></script>
 ```
 
-**npm** (package name reserved; not yet published to the npm registry):
+**npm** (v1.0.0 live on the npm registry):
 
 ```bash
 npm install novara-css
