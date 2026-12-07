@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Novara CSS — Design beyond Bootstrap. Faster than Tailwind. Premium by default.</title>
+<meta name="description" content="Novara CSS v1.0.0 is a premium, real-world CSS framework: 40+ components, 300+ utilities, dark mode and three themes, zero dependencies, no build step.">
+<link rel="icon" href="assets/favicon.ico">
+<link rel="stylesheet" href="assets/novara.min.css">
+<style>
+.nv-home-hero{padding:4.5rem 0 3.5rem}
+.nv-stat{font-size:2rem;font-weight:700;line-height:1}
+.nv-codebox{background:var(--nv-dark);border-radius:var(--nv-radius-lg);padding:1rem 1.25rem;color:#EDE9FE}
+.nv-codebox code{background:transparent;color:#EDE9FE}
+.nv-showcase{border:1px solid var(--nv-border);border-radius:var(--nv-radius-lg);padding:1.5rem;background:var(--nv-surface)}
+.nv-theme-card{cursor:pointer}
+.nv-theme-card.active{outline:3px solid var(--nv-primary);outline-offset:2px}
+@media (max-width:576px){.nv-home-hero{padding:2.5rem 0 2rem}}
+</style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html"><img src="assets/novara-icon.svg" alt="Novara logo" style="height:2rem"> Novara <span class="badge badge-primary">v1.0.0</span></a>
+    <button class="navbar-toggler" data-nv-toggle="navbar" data-nv-target="#topNav" aria-expanded="false" aria-label="Toggle navigation">☰</button>
+    <div class="navbar-collapse" id="topNav">
+      <ul class="navbar-nav ms-auto">
+        <li><a class="nav-link" href="docs.html">Docs</a></li>
+        <li><a class="nav-link" href="examples.html">Examples</a></li>
+        <li><a class="nav-link" href="docs.html#buttons">Components</a></li>
+        <li><a class="nav-link" href="https://github.com/shiboshreeroydev/novara-css">GitHub ↗</a></li>
+        <li><button class="btn btn-outline-primary btn-sm" data-nv-theme-toggle aria-pressed="false"><span class="nv-theme-icon">🌙</span> Theme</button></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="nv-aurora-bg nv-home-hero">
+  <div class="container text-center">
+    <img src="assets/logo.svg" alt="Novara CSS logo" class="mx-auto mb-4 animate-float" style="width:110px;height:110px;border-radius:26px">
+    <h1 class="display-3">Design beyond Bootstrap.<br><span class="nv-gradient-text">Faster than Tailwind.</span><br>Premium by default.</h1>
+    <p class="lead mx-auto mt-3" style="max-width:680px">Novara CSS is a real-world, production-ready CSS framework: 40+ components and 300+ utilities in one stylesheet, with dark mode, three premium themes and vanilla JavaScript — zero dependencies, no build step.</p>
+    <p class="mt-4"><a class="btn btn-gradient btn-lg" href="docs.html">Get started</a> <a class="btn btn-glass btn-lg" href="https://github.com/shiboshreeroydev/novara-css">View on GitHub ↗</a></p>
+    <div class="row justify-content-center mt-4">
+      <div class="col-12 col-md-8">
+        <div class="nv-codebox d-flex justify-content-between align-items-center gap-2 flex-wrap">
+          <code id="install-cmd">npm install novara-css</code>
+          <button class="btn btn-sm btn-outline-light" data-nv-copy="#install-cmd">Copy</button>
+        </div>
+        <p class="small mt-2" style="color:rgba(255,255,255,.85)">v1.0.0 is rolling out on npm — if install reports the version as unavailable, use the CDN link below while it finishes publishing.</p>
+      </div>
+    </div>
+    <div class="row g-3 mt-4 justify-content-center text-center">
+      <div class="col-6 col-md-3"><div class="nv-glass rounded p-3"><div class="nv-stat">40+</div><div class="text-muted small">Components</div></div></div>
+      <div class="col-6 col-md-3"><div class="nv-glass rounded p-3"><div class="nv-stat">300+</div><div class="text-muted small">Utilities</div></div></div>
+      <div class="col-6 col-md-3"><div class="nv-glass rounded p-3"><div class="nv-stat">0</div><div class="text-muted small">Dependencies</div></div></div>
+      <div class="col-6 col-md-3"><div class="nv-glass rounded p-3"><div class="nv-stat">5</div><div class="text-muted small">Breakpoints</div></div></div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="container py-5">
+  <h2 class="text-center mb-2">Everything you need to ship premium pages</h2>
+  <p class="lead text-center text-muted mb-4">One file in, a finished design system out. No config, no compiler, no framework lock-in.</p>
+  <div class="row g-4">
+    <div class="col-md-4"><div class="card card-hover h-100"><div class="card-body"><div class="nv-icon-badge mb-3">▦</div><h5 class="card-title">Tailwind-style utilities</h5><p class="card-text">Spacing, flex, display, text, sizing, borders, shadows and colours — with responsive variants at every breakpoint. Compose layouts in your markup, not in a config file.</p></div></div></div>
+    <div class="col-md-4"><div class="card card-hover h-100"><div class="card-body"><div class="nv-icon-badge mb-3">◈</div><h5 class="card-title">Bootstrap-class components</h5><p class="card-text">Buttons, cards, navbar, modal, dropdown, offcanvas, carousel, tabs, accordion, forms and tables — all familiar names, all restyled premium and all working with one small JS file.</p></div></div></div>
+    <div class="col-md-4"><div class="card card-hover h-100"><div class="card-body"><div class="nv-icon-badge mb-3">◐</div><h5 class="card-title">Dark mode &amp; three themes</h5><p class="card-text">Light and dark out of the box, plus Aurora, Midnight and Sunset themes. One toggle, persisted automatically, respecting your visitor's system preference.</p></div></div></div>
+    <div class="col-md-4"><div class="card card-hover h-100"><div class="card-body"><div class="nv-icon-badge mb-3">✦</div><h5 class="card-title">Premium by default</h5><p class="card-text">Glassmorphism, aurora backgrounds, gradient text and borders, glow shadows and motion — the polish other frameworks make you hand-build, included.</p></div></div></div>
+    <div class="col-md-4"><div class="card card-hover h-100"><div class="card-body"><div class="nv-icon-badge mb-3">♿</div><h5 class="card-title">Accessible, for real</h5><p class="card-text">Focus-visible rings, ARIA attributes, keyboard support (Esc closes overlays), reduced-motion support and print styles — checked, not just claimed.</p></div></div></div>
+    <div class="col-md-4"><div class="card card-hover h-100"><div class="card-body"><div class="nv-icon-badge mb-3">⚡</div><h5 class="card-title">Zero build step</h5><p class="card-text">Link one CSS file and one JS file and you are done. No Node, no bundler, no PostCSS. Drop it into any static page, Laravel, Rails or plain HTML project.</p></div></div></div>
+  </div>
+</section>
+
+<section class="container pb-5">
+  <h2 class="text-center mb-2">Try it live — this page <em>is</em> Novara</h2>
+  <p class="lead text-center text-muted mb-4">Every control below is a real Novara component. Click them.</p>
+  <div class="nv-showcase">
+    <div class="row g-4">
+      <div class="col-md-6">
+        <h5>Buttons &amp; badges</h5>
+        <p class="d-flex gap-2 flex-wrap"><button class="btn btn-primary">Primary</button><button class="btn btn-gradient">Gradient</button><button class="btn btn-glass">Glass</button><button class="btn btn-outline-primary">Outline</button></p>
+        <p><span class="badge badge-primary">New</span> <span class="badge badge-success">Live</span> <span class="badge badge-pill badge-warning">Beta</span> <span class="badge badge-outline-primary">v1.0.0</span></p>
+        <h5 class="mt-4">Alert</h5>
+        <div class="alert alert-success alert-dismissible"><strong>It works.</strong> This alert is dismissible — try the ×.<button class="btn-close" data-nv-dismiss="alert" aria-label="Close"></button></div>
+        <h5 class="mt-4">Modal &amp; toast</h5>
+        <p class="d-flex gap-2 flex-wrap"><button class="btn btn-primary" data-nv-toggle="modal" data-nv-target="#homeModal">Open modal</button><button class="btn btn-success" data-nv-toggle="toast" data-nv-message="Saved — Novara toast works." data-nv-toast-type="success">Show toast</button><button class="btn btn-dark" data-nv-toggle="offcanvas" data-nv-target="#homeCanvas">Offcanvas</button></p>
+      </div>
+      <div class="col-md-6">
+        <h5>Tabs</h5>
+        <div data-nv-tabs>
+          <ul class="nav nav-tabs"><li><button class="nav-link active" data-nv-tab="#htab-a" aria-selected="true">Overview</button></li><li><button class="nav-link" data-nv-tab="#htab-b">Specs</button></li></ul>
+          <div class="tab-content pt-3"><div class="tab-pane active" id="htab-a">40+ components, 300+ utilities, one CSS file, MIT licence.</div><div class="tab-pane" id="htab-b">CSS ~121KB unminified / ~89KB minified · JS ~13KB · zero dependencies.</div></div>
+        </div>
+        <h5 class="mt-4">Form</h5>
+        <form onsubmit="return false">
+          <label class="form-label" for="home-email">Email for release notes</label>
+          <div class="d-flex gap-2"><input class="form-control" id="home-email" type="email" placeholder="you@example.com"><button class="btn btn-gradient" data-nv-toggle="toast" data-nv-message="Thanks — you are on the list (demo only, nothing was sent)." data-nv-toast-type="success">Subscribe</button></div>
+        </form>
+        <h5 class="mt-4">Table</h5>
+        <div class="table-responsive"><table class="table table-striped table-hover mb-0"><thead><tr><th>Plan</th><th>Price</th><th>Status</th></tr></thead><tbody><tr><td>Starter</td><td>$0</td><td><span class="badge badge-success">Live</span></td></tr><tr><td>Pro</td><td>$12/mo</td><td><span class="badge badge-primary">Popular</span></td></tr></tbody></table></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="container pb-5" id="themes">
+  <h2 class="text-center mb-2">Three themes. One attribute.</h2>
+  <p class="lead text-center text-muted mb-4">Click a theme — the whole page re-skins instantly. Your choice persists.</p>
+  <div class="row g-4">
+    <div class="col-md-4"><div class="card nv-theme-card h-100" data-nv-theme-set="aurora"><div class="card-body text-center"><div class="p-4 rounded mb-3" style="background:linear-gradient(135deg,#7C3AED,#EC4899)"><h4 class="text-white mb-0">Aurora</h4></div><p class="card-text">Violet → fuchsia, the Novara signature. Bright, modern, unmistakable.</p></div></div></div>
+    <div class="col-md-4"><div class="card nv-theme-card h-100" data-nv-theme-set="midnight"><div class="card-body text-center"><div class="p-4 rounded mb-3" style="background:linear-gradient(135deg,#0B0B1A,#312E81)"><h4 class="text-white mb-0">Midnight</h4></div><p class="card-text">Deep dark surfaces with glowing accents. Built for dashboards and night owls.</p></div></div></div>
+    <div class="col-md-4"><div class="card nv-theme-card h-100" data-nv-theme-set="sunset"><div class="card-body text-center"><div class="p-4 rounded mb-3" style="background:linear-gradient(135deg,#F59E0B,#DB2777)"><h4 class="text-white mb-0">Sunset</h4></div><p class="card-text">Warm amber energy for bold marketing pages and launches.</p></div></div></div>
+  </div>
+  <p class="text-center mt-3"><button class="btn btn-light" onclick="document.documentElement.removeAttribute('data-nv-theme')">Back to default theme</button> <a class="btn btn-outline-primary" href="docs.html#theming">Theming docs →</a></p>
+</section>
+
+<section class="container pb-5">
+  <h2 class="text-center mb-4">Novara vs the classics</h2>
+  <div class="table-responsive"><table class="table table-striped">
+    <thead><tr><th></th><th>Novara CSS</th><th>Bootstrap 5.3</th><th>Tailwind CSS</th></tr></thead>
+    <tbody>
+      <tr><td>Utility classes</td><td>✓ 300+ built in</td><td>Limited utilities</td><td>✓ Core idea</td></tr>
+      <tr><td>Ready-made components</td><td>✓ 40+ premium</td><td>✓ 25+ components</td><td>Not included (needs UI kit)</td></tr>
+      <tr><td>Dark mode</td><td>✓ Built in + 3 themes</td><td>✓ Colour modes</td><td>✓ Via config</td></tr>
+      <tr><td>Glass / gradient / aurora</td><td>✓ Built in</td><td>Hand-build it</td><td>Hand-build it</td></tr>
+      <tr><td>Build step required</td><td>✕ None — one link</td><td>Optional</td><td>Required for full use</td></tr>
+      <tr><td>JavaScript included</td><td>✓ Vanilla, ~13KB</td><td>✓ Bootstrap JS</td><td>✕ None</td></tr>
+      <tr><td>Dependencies</td><td>0</td><td>0 (CSS+JS)</td><td>Build tooling</td></tr>
+    </tbody>
+  </table></div>
+  <p class="text-muted small text-center">An honest comparison of what each ships out of the box. Bootstrap and Tailwind are great frameworks — Novara exists for people who want both worlds, premium by default.</p>
+</section>
+
+<section class="container pb-5" id="install">
+  <h2 class="text-center mb-4">Install in one minute</h2>
+  <div class="row g-4">
+    <div class="col-md-4"><div class="card h-100"><div class="card-body"><h5 class="card-title">npm</h5><pre><code>npm install novara-css</code></pre><p class="card-text text-muted small">v1.0.0 is rolling out on npm — if it is not visible yet, use the CDN link while it finishes publishing.</p></div></div></div>
+    <div class="col-md-4"><div class="card h-100"><div class="card-body"><h5 class="card-title">CDN</h5><pre><code>&lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/shiboshreeroydev/novara-css@main/dist/novara.min.css"&gt;
+&lt;script src="https://cdn.jsdelivr.net/gh/shiboshreeroydev/novara-css@main/dist/novara.min.js"&gt;&lt;/script&gt;</code></pre><p class="card-text text-muted small">Works right now — served from the GitHub repo via jsDelivr.</p></div></div></div>
+    <div class="col-md-4"><div class="card h-100"><div class="card-body"><h5 class="card-title">Download</h5><p class="card-text">Grab <code>dist/novara.min.css</code> and <code>dist/novara.min.js</code> from the repo and link them locally — no account, no install.</p><p><a class="btn btn-outline-primary" href="https://github.com/shiboshreeroydev/novara-css">Get it on GitHub ↗</a></p></div></div></div>
+  </div>
+  <p class="text-center mt-4"><a class="btn btn-gradient btn-lg" href="docs.html">Read the full docs →</a> <a class="btn btn-outline-primary btn-lg" href="examples.html">See the examples →</a></p>
+</section>
+</main>
+
+<footer class="border-top py-4">
+  <div class="container">
+    <div class="row g-3">
+      <div class="col-md-6"><strong>Novara CSS</strong> <span class="badge badge-primary">v1.0.0</span><p class="text-muted small mb-0">Design beyond Bootstrap. Faster than Tailwind. Premium by default. MIT licence.</p></div>
+      <div class="col-md-6 text-md-end">
+        <a href="https://github.com/shiboshreeroydev/novara-css">GitHub</a> ·
+        <a href="https://www.npmjs.com/package/novara-css">npm</a> ·
+        <a href="https://shiboshreeroydev.netlify.app/">Portfolio</a> ·
+        <a href="docs.html">Docs</a>
+        <p class="text-muted small mb-0 mt-2">Created by <a href="https://github.com/shiboshreeroydev">Shiboshree Roy</a> · RoyTech USA · Rangpur, Bangladesh · © 2026</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="modal" id="homeModal" tabindex="-1"><div class="modal-dialog"><div class="modal-content"><div class="modal-header"><h5 class="modal-title">Welcome to Novara</h5><button class="btn-close" data-nv-dismiss="modal" aria-label="Close"></button></div><div class="modal-body"><p>This modal is pure Novara — open it, press Esc, or click the backdrop. Then read the <a href="docs.html#modal">modal docs</a>.</p></div><div class="modal-footer"><button class="btn btn-light" data-nv-dismiss="modal">Close</button><a class="btn btn-gradient" href="docs.html">Get started</a></div></div></div></div>
+<div class="offcanvas offcanvas-start" id="homeCanvas" tabindex="-1"><div class="offcanvas-header"><h5>Menu</h5><button class="btn-close" data-nv-dismiss="offcanvas" aria-label="Close"></button></div><div class="offcanvas-body"><ul class="list-group list-group-flush"><li class="list-group-item"><a href="docs.html">Documentation</a></li><li class="list-group-item"><a href="examples.html">Examples</a></li><li class="list-group-item"><a href="https://github.com/shiboshreeroydev/novara-css">GitHub</a></li></ul></div></div>
+<div class="toast-container top-end"></div>
+<script src="assets/novara.min.js"></script>
+</body>
+</html>

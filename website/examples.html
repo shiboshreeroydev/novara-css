@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Examples — Novara CSS</title>
+<meta name="description" content="Three complete pages built with Novara CSS only: a product landing page, an admin dashboard and a pricing page.">
+<link rel="icon" href="assets/favicon.ico">
+<link rel="stylesheet" href="assets/novara.min.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html"><img src="assets/novara-icon.svg" alt="Novara logo" style="height:2rem"> Novara <span class="badge badge-primary">v1.0.0</span></a>
+    <button class="navbar-toggler" data-nv-toggle="navbar" data-nv-target="#topNav" aria-expanded="false" aria-label="Toggle navigation">☰</button>
+    <div class="navbar-collapse" id="topNav">
+      <ul class="navbar-nav ms-auto">
+        <li><a class="nav-link" href="docs.html">Docs</a></li>
+        <li><a class="nav-link active" href="examples.html">Examples</a></li>
+        <li><a class="nav-link" href="https://github.com/shiboshreeroydev/novara-css">GitHub ↗</a></li>
+        <li><button class="btn btn-outline-primary btn-sm" data-nv-theme-toggle aria-pressed="false"><span class="nv-theme-icon">🌙</span> Theme</button></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<header class="nv-aurora-bg">
+  <div class="container text-center py-5">
+    <h1 class="display-4">Examples</h1>
+    <p class="lead mx-auto" style="max-width:640px">Three complete, working pages — built with Novara CSS only. No Bootstrap, no Tailwind, no custom CSS framework. Open one, resize it, toggle the theme.</p>
+  </div>
+</header>
+<main class="container py-5">
+  <div class="row g-4">
+    <div class="col-md-4">
+      <div class="card card-hover h-100">
+        <div class="p-4 text-center text-white" style="background:linear-gradient(135deg,#7C3AED,#EC4899);border-radius:var(--nv-radius-lg) var(--nv-radius-lg) 0 0"><h3 class="mb-0">Aurora</h3><p class="mb-0 small">Product landing page</p></div>
+        <div class="card-body">
+          <h5 class="card-title">Landing page</h5>
+          <p class="card-text">Hero with aurora gradient, feature grid, gradient pricing cards and a working FAQ accordion. The template for your next product launch.</p>
+          <p><span class="badge badge-primary">Hero</span> <span class="badge badge-success">Pricing</span> <span class="badge badge-warning">Accordion</span></p>
+          <a class="btn btn-gradient" href="examples/landing.html">Open landing page →</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card card-hover h-100">
+        <div class="p-4 text-center text-white" style="background:linear-gradient(135deg,#0B0B1A,#312E81);border-radius:var(--nv-radius-lg) var(--nv-radius-lg) 0 0"><h3 class="mb-0">Aurora</h3><p class="mb-0 small">Admin dashboard</p></div>
+        <div class="card-body">
+          <h5 class="card-title">Dashboard</h5>
+          <p class="card-text">Sidebar layout, four stat cards, revenue progress bars, activity feed, orders table and a working “New project” modal. Everything an admin panel needs.</p>
+          <p><span class="badge badge-primary">Stat cards</span> <span class="badge badge-success">Table</span> <span class="badge badge-warning">Modal</span></p>
+          <a class="btn btn-gradient" href="examples/dashboard.html">Open dashboard →</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card card-hover h-100">
+        <div class="p-4 text-center text-white" style="background:linear-gradient(135deg,#F59E0B,#DB2777);border-radius:var(--nv-radius-lg) var(--nv-radius-lg) 0 0"><h3 class="mb-0">Aurora</h3><p class="mb-0 small">Pricing page</p></div>
+        <div class="card-body">
+          <h5 class="card-title">Pricing page</h5>
+          <p class="card-text">Three tiers with a featured plan, monthly/annual toggle, a plan comparison table and toast feedback. Copy it for your own SaaS.</p>
+          <p><span class="badge badge-primary">Pricing cards</span> <span class="badge badge-success">Comparison</span> <span class="badge badge-warning">Toast</span></p>
+          <a class="btn btn-gradient" href="examples/pricing.html">Open pricing page →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="card nv-card-gradient mt-5"><div class="card-body text-center p-5">
+    <h3>Build your own with the starter template</h3>
+    <p>Every example started from the same minimal page. Read the docs, copy a component, and make it yours.</p>
+    <p><a class="btn btn-gradient" href="docs.html">Read the docs →</a> <a class="btn btn-outline-primary" href="https://github.com/shiboshreeroydev/novara-css">Get Novara on GitHub ↗</a></p>
+  </div></div>
+</main>
+<footer class="border-top py-4">
+  <div class="container d-flex justify-content-between flex-wrap">
+    <span class="text-muted">© 2026 Novara CSS · MIT licence · Created by <a href="https://github.com/shiboshreeroydev">Shiboshree Roy</a>, RoyTech USA</span>
+    <span><a href="index.html">Home</a> · <a href="docs.html">Docs</a> · <a href="https://www.npmjs.com/package/novara-css">npm</a></span>
+  </div>
+</footer>
+<div class="toast-container top-end"></div>
+<script src="assets/novara.min.js"></script>
+</body>
+</html>
