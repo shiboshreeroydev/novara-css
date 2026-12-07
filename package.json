@@ -1,0 +1,13 @@
+{
+  "name": "novara-css",
+  "version": "1.0.0",
+  "description": "Novara CSS — Design beyond Bootstrap. Faster than Tailwind. Premium by default.",
+  "main": "dist/novara.css",
+  "files": ["dist", "src"],
+  "keywords": ["css", "framework", "ui", "components", "utilities", "dark-mode", "premium"],
+  "author": "Shiboshree Roy <shiboshreeroy.dev@gmail.com> (RoyTech USA)",
+  "license": "MIT",
+  "homepage": "https://github.com/shiboshreeroydev/novara-css",
+  "repository": { "type": "git", "url": "https://github.com/shiboshreeroydev/novara-css.git" },
+  "bugs": { "url": "https://github.com/shiboshreeroydev/novara-css/issues" }
+}
